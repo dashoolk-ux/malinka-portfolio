@@ -1,0 +1,16 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="664.333" height="395" viewBox="0 0 664.333 395" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Group 3" filter="url(#filter0_f_0_11)">
+<path id="Ellipse 1" d="M384.508 188.094C384.508 206.647 359.754 221.687 329.218 221.687C298.682 221.687 273.927 206.647 273.927 188.094C273.927 169.54 298.682 154.5 329.218 154.5C359.754 154.5 384.508 169.54 384.508 188.094Z" fill="#91FF5E"/>
+<path id="Ellipse 3" d="M509.833 188.094C509.833 206.647 485.079 221.687 454.543 221.687C424.007 221.687 399.252 206.647 399.252 188.094C399.252 169.54 424.007 154.5 454.543 154.5C485.079 154.5 509.833 169.54 509.833 188.094Z" fill="#91FF5E"/>
+<path id="Ellipse 2" d="M265.081 188.094C265.081 206.647 240.327 221.687 209.79 221.687C179.254 221.687 154.5 206.647 154.5 188.094C154.5 169.54 179.254 154.5 209.79 154.5C240.327 154.5 265.081 169.54 265.081 188.094Z" fill="#91FF5E"/>
+<path id="Ellipse 5" d="M502.461 202.427C502.461 217.022 482.988 228.854 458.966 228.854C434.944 228.854 415.471 217.022 415.471 202.427C415.471 187.832 434.944 176 458.966 176C482.988 176 502.461 187.832 502.461 202.427Z" fill="#91FF5E"/>
+<path id="Ellipse 4" d="M273.927 212.281C273.927 227.866 253.134 240.5 227.483 240.5C201.833 240.5 181.039 227.866 181.039 212.281C181.039 196.697 201.833 184.063 227.483 184.063C253.134 184.063 273.927 196.697 273.927 212.281Z" fill="#91FF5E"/>
+</g>
+<defs>
+<filter id="filter0_f_0_11" x="0" y="0" width="664.333" height="395" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feGaussianBlur stdDeviation="77.25" result="effect1_foregroundBlur_0_11"/>
+</filter>
+</defs>
+</svg>
